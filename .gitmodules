@@ -1,0 +1,6 @@
+[submodule "iin_rendi_mobil"]
+	path = iin_rendi_mobil
+	url = https://github.com/suli25-26/iin_rendi_mobil.git
+[submodule "iin_rendi_api"]
+	path = iin_rendi_api
+	url = https://github.com/suli25-26/iin_rendi_api.git
